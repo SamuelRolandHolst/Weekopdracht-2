@@ -22,6 +22,6 @@ letter-spacing: 2px;
 transform: scale(1.2);
 }
 nav ul{
-  background-color: gray;
+  background-color: rgba(128, 128, 128, 0.27);
 
 }
