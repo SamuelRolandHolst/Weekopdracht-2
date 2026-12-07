@@ -6,4 +6,8 @@ body {
 h1 {
   color: red;
   font-size: 500%;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
 }
