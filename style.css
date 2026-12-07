@@ -9,7 +9,7 @@ h1 {
 display: flex;
 justify-content: center;
 align-items: center;
-border-bottom: 2px solid white;
+border-bottom: 2px black;
 padding-bottom: 15px;
 margin-bottom: 25px;
 }
