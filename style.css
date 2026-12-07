@@ -9,9 +9,9 @@ h1 {
 display: flex;
 justify-content: center;
 align-items: center;
-border-bottom: 2px solid white;
-padding-bottom: 15px;
-margin-bottom: 25px;
+border-bottom: 2px black;
+padding-bottom: 15px black;
+margin-bottom: 25px black;
 width: 100%;
 display: block;
 }
