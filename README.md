@@ -799,4 +799,23 @@ Geen websitebestanden gewijzigd.
 nnajnfjn
 
 </details>
+
+<details>
+<summary>07-12-2026 11:25:07 (UTC+01:00) | Run | SamuelRolandHolst | 2 gewijzigde bestanden (+9/−6)</summary>
+
+- **Uitgevoerd door:** SamuelRolandHolst
+- **Branch:** main
+- **Websitebestanden na deze actie:** 6
+- **Vorige opgeslagen versie:** [4e99e148e111cf81230143441b9080315c16b471](https://github.com/SamuelRolandHolst/Weekopdracht-2/commit/4e99e148e111cf81230143441b9080315c16b471)
+
+| Bestand | Wijziging | Toegevoegd | Verwijderd |
+| --- | --- | ---: | ---: |
+| index.html | Aangepast | 5 | 6 |
+| style.css | Aangepast | 4 | 0 |
+
+**Verwachting voor Run**
+
+css extern werkt nu
+
+</details>
 <!-- arhc-weblab:log:end -->

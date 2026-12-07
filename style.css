@@ -2,3 +2,7 @@ body {
   font-family: Comfortaa, sans-serif;
   margin: 2rem;
 }
+
+h1 {
+  color: red;
+}
