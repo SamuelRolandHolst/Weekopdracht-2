@@ -9,10 +9,11 @@ h1 {
 display: flex;
 justify-content: center;
 align-items: center;
-background-color: black;
+background-color: white;
 padding: 20px;
 border-radius: 10px;
 width: fit-content;
+margin: 0 auto;
 }
 h2{ 
   Color: black
